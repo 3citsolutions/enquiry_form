@@ -1,0 +1,31 @@
+name: models-probe
+on:
+  push:
+    paths:
+      - '.github/workflows/models_probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  models: read
+  issues: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe models.github.ai with GITHUB_TOKEN
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "tokenlen ${#GH_TOKEN}"
+          echo "== catalog =="
+          curl -sS -m 60 -D - -H "Authorization: Bearer $GH_TOKEN" https://models.github.ai/catalog/models | head -c 800
+          echo
+          echo "== inference =="
+          curl -sS -m 120 -D - -X POST https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/json" -d '{"model":"openai/gpt-4.1","messages":[{"role":"user","content":"Reply exactly PONG"}]}' | head -c 800
+          echo
+          echo "== api.github.com/models =="
+          curl -sS -m 30 -D - -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/models | head -c 400
+          echo
+          echo "== DONE =="
