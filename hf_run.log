@@ -1,5 +1,5 @@
-### {"kind": "egress_ipinfo", "status": 200, "body": "{\n  \"ip\": \"48.217.35.166\",\n  \"city\": \"Dulles Town Center\",\n  \"region\": \"Virginia\",\n  \"country\": \"US\",\n  \"loc\": \"39.0376,-77.4158\",\n  \"org\": \"AS8075 Microsoft Corporation\",\n  \"postal\": \"20164\",\n  \"timezone\": \"America/New_York\",\n  \"readme\": \"https://ipinfo.io/missingauth\"\n}", "t": 0.1}
-### {"kind": "browser_launched", "channel": "chrome", "headless": "False", "t": 7.1}
-### {"kind": "goto_join", "status": 202, "t": 10.0}
-### {"kind": "join_form", "ok": false, "url": "https://huggingface.co/join", "text": "403\n\nDue to suspicious activity originating from your network, access is temporarily blocked. Try again in ~30 minutes. Still stuck after that? Email us and include your IP and the time you saw this message.", "t": 100.2}
-### {"kind": "done", "stage": "join_blocked", "t": 100.4}
+### {"kind": "egress_ipinfo", "status": 200, "body": "{\n  \"ip\": \"135.119.55.244\",\n  \"city\": \"Des Moines\",\n  \"region\": \"Iowa\",\n  \"country\": \"US\",\n  \"loc\": \"41.6005,-93.6091\",\n  \"org\": \"AS8075 Microsoft Corporation\",\n  \"postal\": \"50309\",\n  \"timezone\": \"America/Chicago\",\n  \"readme\": \"https://ipinfo.io/missingauth\"\n}", "t": 0.1}
+### {"kind": "browser_launched", "channel": "chrome", "headless": "False", "t": 2.1}
+### {"kind": "goto_join", "status": 202, "t": 3.6}
+### {"kind": "join_form", "ok": false, "url": "https://huggingface.co/join", "text": "403\n\nDue to suspicious activity originating from your network, access is temporarily blocked. Try again in ~30 minutes. Still stuck after that? Email us and include your IP and the time you saw this message.", "t": 93.7}
+### {"kind": "done", "stage": "join_blocked", "t": 93.8}
