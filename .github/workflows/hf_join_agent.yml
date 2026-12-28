@@ -2,13 +2,18 @@ name: hf-join-agent
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'runs-on label'
+        required: false
+        default: 'ubuntu-latest'
 
 permissions:
   contents: write
 
 jobs:
   hf-join:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runner }}
     timeout-minutes: 25
     steps:
       - name: checkout
