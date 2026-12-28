@@ -1,0 +1,56 @@
+name: kilo-uts-agent
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kilo-uts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      - name: setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright
+          python -m playwright install chromium || true
+
+      - name: run kilo uts agent
+        env:
+          KILO_OUT: kilo_out
+        run: |
+          if command -v xvfb-run >/dev/null 2>&1; then
+            xvfb-run -a python3 ops/kilo_uts_agent.py 2>&1 | tee kilo_run.log
+          else
+            python3 ops/kilo_uts_agent.py 2>&1 | tee kilo_run.log
+          fi
+          echo "exit=${PIPESTATUS[0]}"
+          ls -la kilo_out || true
+
+      - name: upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kilo-out-${{ github.run_id }}
+          path: kilo_out/
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: commit result
+        if: always()
+        run: |
+          git config user.email "3citsolutionsntelecom@gmail.com"
+          git config user.name "3citsolutions"
+          git add -f kilo_out kilo_run.log 2>/dev/null || true
+          git commit -m "kilo uts run ${{ github.run_id }} [skip ci]" || true
+          git push || true
