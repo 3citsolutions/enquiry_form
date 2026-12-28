@@ -1,0 +1,307 @@
+{
+  "cookies": [
+    {
+      "name": "_octo",
+      "value": "GH1.1.1864609403.1798409717",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": 1829945717.114828,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cpu_bucket",
+      "value": "xlg",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "preferred_color_mode",
+      "value": "light",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tz",
+      "value": "Asia%2FShanghai",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "datadome",
+      "value": "uzTks2WBTsFszMruHdpnKba~0cS1JhCQQzMc56LXMMNJS5uk_Zprtl9Sfw24in_a_cZG3PFNTmr8uf6nTtm1SIgYyc1eqnsEZY3zr3rhFosTelHm3V3otxxgtRrmIQKh",
+      "domain": ".octocaptcha.com",
+      "path": "/",
+      "expires": 1829945766.104418,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://github.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_device_id",
+      "value": "acd55e7ff3c8b654f7d7ddeec1a8c925",
+      "domain": "github.com",
+      "path": "/",
+      "expires": 1829945767.928538,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "datadome",
+      "value": "1Tx15uJyRxJBp4sa11iG8PmubpxPBqQcZTBNH2kIZ5V6dm9YWXL4qflHg9MoEabNp1KNcS6vVNLSN2w777aS~CQ~w~fin2X_6IkSE82lzz31WPdrXTIMcVEv2ZidnhJU",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": 1829945767.928754,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax",
+      "partitionKey": "https://github.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "saved_user_sessions",
+      "value": "195861564%3AktJtvlNen-ysxOIRnXq_vgyAh5jLJZb_zV05TlYF_pkJzAQW",
+      "domain": "github.com",
+      "path": "/",
+      "expires": 1806185939.904439,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "user_session",
+      "value": "ktJtvlNen-ysxOIRnXq_vgyAh5jLJZb_zV05TlYF_pkJzAQW",
+      "domain": "github.com",
+      "path": "/",
+      "expires": 1799619539.904587,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-user_session_same_site",
+      "value": "ktJtvlNen-ysxOIRnXq_vgyAh5jLJZb_zV05TlYF_pkJzAQW",
+      "domain": "github.com",
+      "path": "/",
+      "expires": 1799619539.904629,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "tz",
+      "value": "Asia%2FShanghai",
+      "domain": "github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "color_mode",
+      "value": "%7B%22color_mode%22%3A%22auto%22%2C%22light_theme%22%3A%7B%22name%22%3A%22light%22%2C%22color_mode%22%3A%22light%22%7D%2C%22dark_theme%22%3A%7B%22name%22%3A%22dark%22%2C%22color_mode%22%3A%22dark%22%7D%7D",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "logged_in",
+      "value": "yes",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": 1829945939.904692,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dotcom_user",
+      "value": "3citsolutions",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": 1829945939.904723,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ui_eligible",
+      "value": "code_view.repos",
+      "domain": ".github.com",
+      "path": "/",
+      "expires": 1830009145.74655,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "last_write_ms",
+      "value": "1798410491449",
+      "domain": "github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-ghlw",
+      "value": "d9vgZBfjiWPGnlOostKokZqeWncuuaIcCbZROtBOSX%2FAh1TR1EukvWjZRjXt2Vcn9Uq9Z3vwHVYv4Z3exRFCMs%2FpAPfXZQDqAfwdJ6FzXyKjqXjiu%2FKA5dtp50S%2F93Gdg5C%2BHS24RwAgAzS78j9MFRT4yeZ8NhNeIjrFisnG2AqjpbLGDlIB%2FLrEMywuWCqJ%2BypIHfUIz%2B7vJ%2BwkUsBO%2FR2Cu9jXH2kA0dCtekdzoySmOKbfZtryHo%2BeL01G6ZXowAMPUhTWFJvKREQlVQQKptd%2BcgtLJjW%2BbsWr--DSMAnXg3rM27qlBV--falA2sTTSBFdTyQYCtjS2g%3D%3D",
+      "domain": "github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_vcrr_99197b56da7577df",
+      "value": "dpl_8EmuP2pYsDdBrn9Wy5CtfQNT5fmp|0.9566",
+      "domain": "app.kilo.ai",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__Host-kilo-web-tx-nbRyDFaU7DFlglwTHcRFUT0OGjJJ7UvodMtJnWgD8jg",
+      "value": "eyJ2IjoxLCJzdGF0ZSI6Im5iUnlERmFVN0RGbGdsd1RIY1JGVVQwT0dqSko3VXZvZE10Sm5XZ0Q4amciLCJ2ZXJpZmllciI6InBMSFVBNXhIQ3hpQV9yY3JhYTNQRGFLSzBkUmQzUl90bVhJMFhoVVJBc2MiLCJyZXR1cm5fdG8iOiIvdXNlcnMvYWZ0ZXItc2lnbi1pbiIsImV4cCI6MTc5ODQ3Mzc0Mn0",
+      "domain": "app.kilo.ai",
+      "path": "/",
+      "expires": 1798473742.537169,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-kilo-web-binding-657d6fcf5bc5a373f7525e0f9e25edb0f889be776f6afe9720b7c8e0f96a8735",
+      "value": "_T2gYu1gjmf61-gCH0KRx1QN8pxA1AmJgntxCp-84jw",
+      "domain": "app.kilo.ai",
+      "path": "/",
+      "expires": 1798473862.537249,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-uts_sja4_3b117301257481ac80b3df373e314678",
+      "value": "s3ZPWdN5MMrO2nOZKlevyNt1m6xs_mY0IBY-6zaUttE",
+      "domain": "uts.kiloapps.io",
+      "path": "/",
+      "expires": 1798473743.004006,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gh_sess",
+      "value": "DptLCe9QzPbMR96C4rbibo9a9GBePKZlycQytu5ODJ%2FVGDI5UvJJStl4VH8U2t5E3WNe5hsE%2FbpUZ7n7zVi5f3jsgLm%2B1iOSoE9mb31MaSjyP1SJJU4fd7HQesqTgLS9G8ZP%2FJLxQeYxNSuUyIy2lUF2M6PKCb%2FP9JE2v1ETcQ9iNdaOX8haCOJvbA1mNFIZ6BPKQ5P6Ika%2B8l4dZUqAbVwPEMdR9MIqvVsPMHJ75oIJjOnOi%2BG4hXzD7y6WYzkXSpfn%2FYPWOTCoK4XLebGyIVhe88IXDnakwO3O4MtD7Fzgj18Es3poSmimg2U%2FO3r5nFJodNSWPEJMHQCP%2FSlwyAy85FC%2F%2F3fXKsYUtKHsZ2JTq0MoR9L2nyriLXpVALNP%2BDXTJ%2BJ5%2FVgYXxp7keZqMpgdOGklI706cnD3hddomBCdppf7AoIln8qiLiPhvZ%2BM2l6PteCzAqxNpf8EIM4z%2BVoWDZFNhdoYtv%2BAcunviF9VNFY%2FVZw8jPxptM6XhRno1Xgbd%2BmX8tK0LfmWo%2FhmS5Md2aDlxRmuHote8ktWLEPnggyQImKHOqzDP5%2FyKWG%2F4EkxmnaqMAJTrOLG3Y%2BrL6X3UapSctlBLwEUIopEnjy4u6vzAUvfnjbYNY1HaehmgBw35D6LF5fsoKFYn1zRBUDTIBjYU98b0968P%2BtfFgwqJtf078QuH97rIWueANjuybrkIW7rb4KIQkptiOR3ZF95QFbKjqhzKHxBt%2FkAEK8%3D--s1HXpPhdC3DHvrXD--KM786EA1wDlPWcTICaXXUg%3D%3D",
+      "domain": "github.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Host-uts_signup_2d5792d14307434e",
+      "value": "w8KuDsWgFAnorzUBdakvmcRpNFl20dJ-XvtG8U55jZQ",
+      "domain": "uts.kiloapps.io",
+      "path": "/",
+      "expires": 1798473747.9899,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://github.com",
+      "localStorage": [
+        {
+          "name": "offline_cache_schema_first_seen::offline_cache_v2::",
+          "value": "1798409943657"
+        },
+        {
+          "name": "AGENT_TASKS_SELECTED_MODEL_v1",
+          "value": "auto"
+        },
+        {
+          "name": "COPILOT_AUTH_TOKEN",
+          "value": "{\"value\":\"gJPNJWv-v80WkxlFMkhXVhmxLD_v9Tf4xQhc2GNc-M6b2F93S4U0Jn0_syMFNJDATTTkjPMqHZNrYPoHlm8XwjnAGvoYW6OebvG3U6zIzXo=\",\"expiration\":\"2026-12-27T22:58:12.000Z\",\"ssoOrgIDs\":[]}"
+        },
+        {
+          "name": "AGENT_SESSIONS_TOKEN:account:3citsolutions:expiry",
+          "value": "1798496890617"
+        },
+        {
+          "name": "AGENT_SESSIONS_TOKEN:account:3citsolutions",
+          "value": "{\"value\":\"n0j3RqUVI1Z_51tqDL8p3kyWkhUmAlg7tyW6cEEgReylYsvvBC6y_eY_CepyFj4KufQ2vomLMRL8NThuEydHnOMEdVfKCt667hpXCePIR9w=\",\"expiration\":\"2026-12-27T23:28:08Z\",\"ssoOrgIDs\":[]}"
+        },
+        {
+          "name": "COPILOT_SAVED_USER_MESSAGE_dashboard_null",
+          "value": ""
+        },
+        {
+          "name": "COPILOT_SAVED_USER_MESSAGE_dashboard_null:expiry",
+          "value": "1798496343731"
+        },
+        {
+          "name": "CMC_AUTH_TOKEN:account:3citsolutions:expiry",
+          "value": "1798496892138"
+        },
+        {
+          "name": "CMC_AUTH_TOKEN:account:3citsolutions",
+          "value": "{\"value\":\"O1hIHz4XwxeTvIedxTKxsWUAxSentCMzt7zJRfinJGCfChFtaLPkmDu84Q6NqmZdnPiZNlnAtW4tNJb6Ax9aHq4AnS5TfK8Vn460ApQFlmQ=\",\"expiration\":\"2026-12-27T23:28:11.000Z\",\"ssoOrgIDs\":[]}"
+        },
+        {
+          "name": "COPILOT_AUTH_TOKEN:expiry",
+          "value": "1798496892742"
+        },
+        {
+          "name": "offline_cache_last_cleanup::offline_cache_v2::3citsolutions::queries",
+          "value": "1798409943773"
+        }
+      ]
+    },
+    {
+      "origin": "https://geo.captcha-delivery.com",
+      "localStorage": [
+        {
+          "name": "datadome_ets2CF892E038EE5D8217D27787467ED2",
+          "value": "[1798409727244]"
+        }
+      ]
+    },
+    {
+      "origin": "https://challenges.cloudflare.com",
+      "localStorage": [
+        {
+          "name": "cf.turnstile.u",
+          "value": "ChRKRAyogVDAIhoFhzsI3m62FRB5O0b3FTKuNRJcoNjC0PnmP4-nG-2A5UKpdF8RBH1ldZXH0kPYZu_G5t2xr-AwtTkPvxn0z1Rmtu72kw"
+        }
+      ]
+    }
+  ]
+}

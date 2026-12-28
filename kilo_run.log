@@ -1,0 +1,186 @@
+### {"kind": "browser_launched", "t": 6.9, "channel": "chrome", "headless": "False"}
+### {"kind": "at_uts", "t": 12.6, "url": "https://uts.kiloapps.io/authorize?response_type=code&client_id=kilo-web&redirect_uri=https%3A%2F%2Fapp.kilo.ai%2Fapi%2Fauth%2Futs%2Fcallback&scope=uts%3Abrowser-session.read&resource=https%3A%2F%2Futs"}
+### {"kind": "resp_progress", "t": 12.6, "n": 5, "last": [200, "POST", "https://uts.kiloapps.io/signin/passkey/options"]}
+### {"kind": "dom_text", "t": 12.6, "name": "step1_uts", "url": "https://uts.kiloapps.io/authorize?response_type=code&client_id=kilo-web&redirect_uri=https%3A%2F%2Fapp.kilo.ai%2Fapi%2Fauth%2Futs%2Fcallback&scope=uts%3Abrowser-session.read&resource=https%3A%2F%2Futs", "txt": "Kilo\nSign in or create an account\nContinue with Anaconda\nContinue with Google\nContinue with GitHub\nContinue with ChatGPT\nContinue with Claude\nOther sign-in options\nor\nEmail address\n\nA work address with single sign-on continues at your organization.\n\nContinue with email\nor\nSign in with a passkey\n\nBy continuing, you are agreeing to the Terms & Conditions and the Privacy Policy."}
+### {"kind": "console", "t": 12.7, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.7, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 13.7, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 13.7, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 13.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "clicked_github", "t": 15.9}
+### {"kind": "after_github_click", "t": 17.4, "url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72"}
+### {"kind": "at_create", "t": 18.9, "url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72"}
+### {"kind": "resp_progress", "t": 18.9, "n": 10, "last": [200, "GET", "https://uts.kiloapps.io/favicon.svg"]}
+### {"kind": "console", "t": 18.9, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 18.9, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 18.9, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 18.9, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "dom_text", "t": 18.9, "name": "step4_create", "url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "txt": "Kilo\nCreate your Kilo account\n\nCreate your Kilo account with GitHub as 3…@gmail.com.\n\nCreate account and continue\n\nUse another sign-in method"}
+### {"kind": "turnstile_ready", "t": 18.9, "i": 0, "url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "tok": "", "toklen": 0, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}
+### {"kind": "cf_frame", "t": 18.9, "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/2kw6o/0x4AAAAAAGf6ms6rusQO-TwK/dark/fbE/new/flexible?lang=auto", "txt": "", "box": null}
+### {"kind": "click_checkbox", "t": 18.9, "x": 510, "y": 473.8, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}
+### {"kind": "console", "t": 19.3, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 20.8, "ty": "warning", "txt": "[Cloudflare Turnstile] Error: 600010."}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 31.4, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 31.4, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 31.4, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "cf_frame_txt", "t": 49.4, "txt": ""}
+### {"kind": "no_token_attempt", "t": 49.4, "attempt": 0, "snap": {"url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "tok": "", "toklen": 0, "hasTS": true, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}}
+### {"kind": "console", "t": 49.8, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 51.3, "ty": "warning", "txt": "[Cloudflare Turnstile] Error: 600010."}
+### {"kind": "console", "t": 61.8, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 61.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 61.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 61.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "cf_frame_txt", "t": 79.8, "txt": ""}
+### {"kind": "no_token_attempt", "t": 79.8, "attempt": 1, "snap": {"url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "tok": "", "toklen": 0, "hasTS": true, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}}
+### {"kind": "console", "t": 80.2, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 81.7, "ty": "warning", "txt": "[Cloudflare Turnstile] Error: 600010."}
+### {"kind": "console", "t": 92.2, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 92.2, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.2, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.2, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.2, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 92.3, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 92.3, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 92.3, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "cf_frame_txt", "t": 110.3, "txt": ""}
+### {"kind": "no_token_attempt", "t": 110.3, "attempt": 2, "snap": {"url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "tok": "", "toklen": 0, "hasTS": true, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}}
+### {"kind": "console", "t": 110.7, "ty": "debug", "txt": "Error"}
+### {"kind": "turnstile_failed", "t": 110.7, "url": "https://uts.kiloapps.io/signin/create?id=2d5792d1-4307-434e-8c34-8ae02cccbd72", "snap": {"toklen": 0, "hasTS": true, "wrect": {"x": 488, "y": 438.25, "w": 390, "h": 71}}}
+### {"kind": "manual_render", "t": 110.7, "r": "rendered"}
+### {"kind": "console", "t": 112.2, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 112.2, "ty": "warning", "txt": "[Cloudflare Turnstile] Error: 600010."}
+### {"kind": "console", "t": 113.7, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 113.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 113.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 113.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 122.8, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "debug", "txt": "%c%o font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 122.8, "ty": "dir", "txt": " Error"}
+### {"kind": "console", "t": 122.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "dirxml", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "table", "txt": "%c%d font-size:0;color:transparent Error"}
+### {"kind": "console", "t": 122.8, "ty": "warning", "txt": "OTS parsing error: Size of decompressed WOFF 2.0 is less than compressed size"}
+### DONE 141.1
